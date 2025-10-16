@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic To-Do List</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  <header>
+    <h1>To-Do List</h1>
+  </header>
+
+  <main>
+    <!-- ===== Filter Buttons ===== -->
+    <div class="filters">
+      <button id="allBtn" class="active">All</button>
+      <button id="activeBtn">Active</button>
+      <button id="completedBtn">Completed</button>
+    </div>
+
+    <!-- ===== Input for New Todo ===== -->
+    <div class="add-todo">
+      <input type="text" id="newTodo" placeholder="Add a new to-do..." />
+      <button id="addBtn">+ Add</button>
+    </div>
+
+    <!-- ===== To-Do List ===== -->
+    <ul id="todoList"></ul>
+  </main>
+
+  <footer>
+    <p>© 2025 JSONPlaceholder To-Do Integration</p>
+  </footer>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>
